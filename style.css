@@ -1,0 +1,16 @@
+canvas {
+  background: #a8e6cf;
+  display: block;
+  margin: auto;
+}
+
+#controls {
+  text-align: center;
+  margin-top: 10px;
+}
+
+button {
+  font-size: 20px;
+  margin: 5px;
+  padding: 10px;
+}

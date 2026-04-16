@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Princess Game</title>
+</head>
+
+<body>
+
+  <canvas id="gameCanvas"></canvas>
+
+  <!-- 🎬 VIDEO CUTSCENE -->
+  <video id="endingVideo" width="300" style="display:none;" playsinline>
+    <source src="https://raw.githubusercontent.com/alfianryuma17-dev/lagu-rafita/main/Video_Animasi_Karakter_Berpelukan.mp4" type="video/mp4">
+  </video>
+  
+  <div id="controls">
+    <button ontouchstart="move('ArrowUp')" onmousedown="move('ArrowUp')">⬆️</button><br>
+    <button ontouchstart="move('ArrowLeft')" onmousedown="move('ArrowLeft')">⬅️</button>
+    <button ontouchstart="move('ArrowDown')" onmousedown="move('ArrowDown')">⬇️</button>
+    <button ontouchstart="move('ArrowRight')" onmousedown="move('ArrowRight')">➡️</button>
+  </div>
+
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: #fff7f9;
+    }
+
+    #gameCanvas {
+      display: block;
+      margin: auto;
+    }
+
+    #controls {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+    }
+
+    #controls button {
+      font-size: 22px;
+      margin: 5px;
+      padding: 12px;
+      border-radius: 12px;
+      border: none;
+      background: rgba(255,182,193,0.8);
+    }
+    
+  </style>
+
+  <script src="script.js"></script>
+</body>
+</html>
